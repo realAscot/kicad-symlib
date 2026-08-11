@@ -4,6 +4,7 @@
 
 - [**Personal KiCAD Symbol Library**](#personal-kicad-symbol-library)
   - [Informationen](#informationen)
+  - [Bibliotheken](#bibliotheken)
   - [Anleitung](#anleitung)
     - [MyCustomLib – KiCad Symbol Library](#mycustomlib--kicad-symbol-library)
       - [Direkteinbindung in KiCad 9](#direkteinbindung-in-kicad-9)
@@ -18,6 +19,20 @@
 ## Informationen
 
 - [x] [Weitere KiCAD Symbole](https://kicad.github.io/symbols/)
+
+## Bibliotheken
+
+Jede Bibliothek hat einen eigenen Ordner mit `README.md`, der alle Symbole als SVG-Bilder auflistet:
+
+| Bibliothek | Symbole |
+|---|---|
+| [devices](symlib/devices/README.md) | Geräte (PLC, Netzteil, Sensoren, …) |
+| [elektronik](symlib/elektronik/README.md) | Elektronik-Bauteile (Dioden, Kondensator, …) |
+| [hauselektrik](symlib/hauselektrik/README.md) | Hausinstallation (Schalter, Steckdosen) |
+| [hydraulik_pneumatic](symlib/hydraulik_pneumatic/README.md) | Hydraulik / Pneumatik |
+| [lomix-industrietechnik-wasserhydraulik](symlib/lomix-industrietechnik-wasserhydraulik/README.md) | Wasserhydraulik |
+| [mechanics](symlib/mechanics/README.md) | Mechanik (Hutschienen) |
+| [standart](symlib/standart/README.md) | Standard-Symbole (Motor, Relais, Sensoren, …) |
 
 ## Anleitung
 
