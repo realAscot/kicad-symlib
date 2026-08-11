@@ -1,0 +1,51 @@
+﻿# standart
+
+| Symbol | Abbildung |
+|---|---|
+| `Leitungsangabe_(neutral)` | ![](Leitungsangabe_(neutral)_unit1.svg) |
+| `Leuchte_(H)` | ![](Leuchte_(H)_unit1.svg) |
+| `Motor_1-Phasen_(M)` | ![](Motor_1-Phasen_(M)_unit1.svg) |
+| `Motor_3-Phasen_(M)` | ![](Motor_3-Phasen_(M)_unit1.svg) |
+| `PE` | ![](PE_unit1.svg) |
+| `PLC_IN_(E)` | ![](PLC_IN_(E)_unit1.svg) |
+| `PLC_IN_ANALOG_RTD_(E)` | ![](PLC_IN_ANALOG_RTD_(E)_unit1.svg) |
+| `PLC_OUT_(A)` | ![](PLC_OUT_(A)_unit1.svg) |
+| `Regler_(S)` | ![](Regler_(S)_unit1.svg) |
+| `Relais_(K)_A1-A2` | ![](Relais_(K)_A1-A2_unit1.svg) |
+| `Relais_(K)_NC` | ![](Relais_(K)_NC_unit1.svg) |
+| `Relais_(K)_NO` | ![](Relais_(K)_NO_unit1.svg) |
+| `Relais_(K)_NO_Allpolig` | ![](Relais_(K)_NO_Allpolig_unit1.svg) |
+| `Relais_(K)_PLC_13-14` | ![](Relais_(K)_PLC_13-14_unit1.svg) |
+| `Relais_(K)_PLC_A1-A2` | ![](Relais_(K)_PLC_A1-A2_unit1.svg) |
+| `Relais_(K)_PLC_A1-A2+13-14` | ![](Relais_(K)_PLC_A1-A2+13-14_unit1.svg) |
+| `SPD_Type-2_(L)` | ![](SPD_Type-2_(L)_unit1.svg) |
+| `SPD_Type-3_(L)` | ![](SPD_Type-3_(L)_unit1.svg) |
+| `SSR_(U)` | ![](SSR_(U)_unit1.svg) |
+| `Schalter_(F)_1-6` | ![](Schalter_(F)_1-6_unit1.svg) |
+| `Schalter_I-0-II_(S)_NO` | ![](Schalter_I-0-II_(S)_NO_unit1.svg) |
+| `Schalter_LS_(F)` | ![](Schalter_LS_(F)_unit1.svg) |
+| `Schalter_LS_allpolig_(F)` | ![](Schalter_LS_allpolig_(F)_unit1.svg) |
+| `Schalter_MS_(Q)_1-6` | ![](Schalter_MS_(Q)_1-6_unit1.svg) |
+| `Schalter_MS_(Q)_13-14+21-22` | ![](Schalter_MS_(Q)_13-14+21-22_unit1.svg) |
+| `Schalter_Notaus_(S)_NC` | ![](Schalter_Notaus_(S)_NC_unit1.svg) |
+| `Schalter_RCD_allpolig_klassisch_(F)_1-6` | ![](Schalter_RCD_allpolig_klassisch_(F)_1-6_unit1.svg) |
+| `Schalter_Schluessel_(S)_NO` | ![](Schalter_Schluessel_(S)_NO_unit1.svg) |
+| `Schalter_allpolig_(S)` | ![](Schalter_allpolig_(S)_unit1.svg) |
+| `Sensor_(S)_NO` | ![](Sensor_(S)_NO_unit1.svg) |
+| `Sensor_(S)_PILZ_NO_NC` | ![](Sensor_(S)_PILZ_NO_NC_unit1.svg) |
+| `Sensor_Druck_(B)_NO` | ![](Sensor_Druck_(B)_NO_unit1.svg) |
+| `Sensor_PNP_Fe_(B)_NC` | ![](Sensor_PNP_Fe_(B)_NC_unit1.svg) |
+| `Sensor_PNP_Fe_(B)_NO` | ![](Sensor_PNP_Fe_(B)_NO_unit1.svg) |
+| `Sensor_PNP_Fe_(B)_NO_NC` | ![](Sensor_PNP_Fe_(B)_NO_NC_unit1.svg) |
+| `Spule_CT_(B)` | ![](Spule_CT_(B)_unit1.svg) |
+| `Spule_Transformator_einpolig_(T)` | ![](Spule_Transformator_einpolig_(T)_unit1.svg) |
+| `Steckdose_Stecker_M_(X)` | ![](Steckdose_Stecker_M_(X)_unit1.svg) |
+| `Steckdose_W_(X)` | ![](Steckdose_W_(X)_unit1.svg) |
+| `TCP_(X)` | ![](TCP_(X)_unit1.svg) |
+| `Taster_(S)_NC` | ![](Taster_(S)_NC_unit1.svg) |
+| `Taster_(S)_NC+NO` | ![](Taster_(S)_NC+NO_unit1.svg) |
+| `Taster_(S)_NO` | ![](Taster_(S)_NO_unit1.svg) |
+| `Ventil_(Y)` | ![](Ventil_(Y)_unit1.svg) |
+| `Verbinder_RJ45_(X)` | ![](Verbinder_RJ45_(X)_unit1.svg) |
+| `Verbinder_Standart_einfach_(X)` | ![](Verbinder_Standart_einfach_(X)_unit1.svg) |
+
